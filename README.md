@@ -50,7 +50,13 @@ Daily active users (DAU) sums assume region/device counts are mutually exclusive
 
 ## Dashboard
 
-![VendBridge product analytics dashboard, adoption KPIs, installation warning, DAU and transactions](VendBridge_Dashboard.png)
+![VendBridge dashboard view 1, adoption and engagement](VendBridge_View_1_Updated.png)
+
+![VendBridge dashboard view 2, reliability and regions](VendBridge_View_2_Updated.png)
+
+![VendBridge dashboard view 3, DAU forecast](VendBridge_View_3_Updated.png)
+
+![VendBridge dashboard view 4, measurement and data quality](VendBridge_View_4_Updated.png)
 
 The dashboard surfaces the installation-count warning alongside average DAU and recorded transactions, so the measurement blocker is visible before any acquisition claim can be made.
 
